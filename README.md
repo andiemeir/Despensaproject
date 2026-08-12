@@ -1,4 +1,4 @@
-# Despensa e Stock de Alimentos
+# Despensa e Stock de Alimentos — Python
 
 Aplicação didática em Python com interface Tkinter e base de dados MySQL.
 
@@ -18,18 +18,20 @@ Aplicação didática em Python com interface Tkinter e base de dados MySQL.
 
 ## Preparação
 
-1. Iniciar Apache e MySQL no Laragon.
+1. Iniciar Apache e MySQL no ambiente local.
 2. Abrir o phpMyAdmin.
 3. Importar um dos ficheiros SQL:
    - `despensa.sql`: estrutura vazia com as famílias iniciais.
    - `despensa_github.sql`: estrutura e dados de demonstração.
-4. Instalar a dependência:
+4. Copiar `config.example.json` para `config.json` e preencher nesse novo
+   ficheiro os dados da ligação MySQL. O `config.json` não é publicado.
+5. Instalar a dependência:
 
    ```text
    pip install -r requirements.txt
    ```
 
-5. Executar `main.py` no PyCharm.
+6. Executar `main.py` no PyCharm.
 
 ## Estrutura
 
@@ -45,6 +47,6 @@ Aplicação didática em Python com interface Tkinter e base de dados MySQL.
 
 ## Publicação no GitHub
 
-O ficheiro `.gitignore` exclui o ambiente virtual, as configurações locais
-do PyCharm e ficheiros temporários. Não devem ser publicados dados pessoais,
-fotografias de faturas ou palavras-passe reais.
+O ficheiro `.gitignore` exclui o ambiente virtual, configurações locais,
+segredos, ficheiros do PyCharm e artefactos temporários. Não devem ser
+publicadas palavras-passe reais nem outros dados pessoais.
